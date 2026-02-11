@@ -8,7 +8,7 @@ RESUME_FILENAME = 'Rubiales_CarlJohn_RESUME.pdf'
 
 @app.route('/')
 def home():
-    return render_template('home.html')
+    return render_template('index.html')
 
 @app.route('/resume')
 def view_resume():
